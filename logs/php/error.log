@@ -1,0 +1,107 @@
+[12-Mar-2026 02:13:14 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function the_field() in C:\Users\shaik\Local Sites\waypoint\app\bedrock\web\app\themes\waypoint-theme\waypoint-theme\index.php:12
+Stack trace:
+#0 C:\Users\shaik\Local Sites\waypoint\app\bedrock\web\wp\wp-includes\template-loader.php(132): include()
+#1 C:\Users\shaik\Local Sites\waypoint\app\bedrock\web\wp\wp-blog-header.php(19): require_once('C:\\Users\\shaik\\...')
+#2 C:\Users\shaik\Local Sites\waypoint\app\bedrock\web\index.php(7): require('C:\\Users\\shaik\\...')
+#3 {main}
+  thrown in C:\Users\shaik\Local Sites\waypoint\app\bedrock\web\app\themes\waypoint-theme\waypoint-theme\index.php on line 12
+[12-Mar-2026 02:13:14 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function the_field() in C:\Users\shaik\Local Sites\waypoint\app\bedrock\web\app\themes\waypoint-theme\waypoint-theme\index.php:12
+Stack trace:
+#0 C:\Users\shaik\Local Sites\waypoint\app\bedrock\web\wp\wp-includes\template-loader.php(132): include()
+#1 C:\Users\shaik\Local Sites\waypoint\app\bedrock\web\wp\wp-blog-header.php(19): require_once('C:\\Users\\shaik\\...')
+#2 C:\Users\shaik\Local Sites\waypoint\app\bedrock\web\index.php(7): require('C:\\Users\\shaik\\...')
+#3 {main}
+  thrown in C:\Users\shaik\Local Sites\waypoint\app\bedrock\web\app\themes\waypoint-theme\waypoint-theme\index.php on line 12
+[12-Mar-2026 02:13:22 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function the_field() in C:\Users\shaik\Local Sites\waypoint\app\bedrock\web\app\themes\waypoint-theme\waypoint-theme\index.php:12
+Stack trace:
+#0 C:\Users\shaik\Local Sites\waypoint\app\bedrock\web\wp\wp-includes\template-loader.php(132): include()
+#1 C:\Users\shaik\Local Sites\waypoint\app\bedrock\web\wp\wp-blog-header.php(19): require_once('C:\\Users\\shaik\\...')
+#2 C:\Users\shaik\Local Sites\waypoint\app\bedrock\web\index.php(7): require('C:\\Users\\shaik\\...')
+#3 {main}
+  thrown in C:\Users\shaik\Local Sites\waypoint\app\bedrock\web\app\themes\waypoint-theme\waypoint-theme\index.php on line 12
+[12-Mar-2026 02:13:22 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function the_field() in C:\Users\shaik\Local Sites\waypoint\app\bedrock\web\app\themes\waypoint-theme\waypoint-theme\index.php:12
+Stack trace:
+#0 C:\Users\shaik\Local Sites\waypoint\app\bedrock\web\wp\wp-includes\template-loader.php(132): include()
+#1 C:\Users\shaik\Local Sites\waypoint\app\bedrock\web\wp\wp-blog-header.php(19): require_once('C:\\Users\\shaik\\...')
+#2 C:\Users\shaik\Local Sites\waypoint\app\bedrock\web\index.php(7): require('C:\\Users\\shaik\\...')
+#3 {main}
+  thrown in C:\Users\shaik\Local Sites\waypoint\app\bedrock\web\app\themes\waypoint-theme\waypoint-theme\index.php on line 12
+[12-Mar-2026 02:13:23 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function the_field() in C:\Users\shaik\Local Sites\waypoint\app\bedrock\web\app\themes\waypoint-theme\waypoint-theme\index.php:12
+Stack trace:
+#0 C:\Users\shaik\Local Sites\waypoint\app\bedrock\web\wp\wp-includes\template-loader.php(132): include()
+#1 C:\Users\shaik\Local Sites\waypoint\app\bedrock\web\wp\wp-blog-header.php(19): require_once('C:\\Users\\shaik\\...')
+#2 C:\Users\shaik\Local Sites\waypoint\app\bedrock\web\index.php(7): require('C:\\Users\\shaik\\...')
+#3 {main}
+  thrown in C:\Users\shaik\Local Sites\waypoint\app\bedrock\web\app\themes\waypoint-theme\waypoint-theme\index.php on line 12
+[12-Mar-2026 02:13:23 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function the_field() in C:\Users\shaik\Local Sites\waypoint\app\bedrock\web\app\themes\waypoint-theme\waypoint-theme\index.php:12
+Stack trace:
+#0 C:\Users\shaik\Local Sites\waypoint\app\bedrock\web\wp\wp-includes\template-loader.php(132): include()
+#1 C:\Users\shaik\Local Sites\waypoint\app\bedrock\web\wp\wp-blog-header.php(19): require_once('C:\\Users\\shaik\\...')
+#2 C:\Users\shaik\Local Sites\waypoint\app\bedrock\web\index.php(7): require('C:\\Users\\shaik\\...')
+#3 {main}
+  thrown in C:\Users\shaik\Local Sites\waypoint\app\bedrock\web\app\themes\waypoint-theme\waypoint-theme\index.php on line 12
+[12-Mar-2026 02:17:09 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function the_field() in C:\Users\shaik\Local Sites\waypoint\app\bedrock\web\app\themes\waypoint-theme\waypoint-theme\index.php:12
+Stack trace:
+#0 C:\Users\shaik\Local Sites\waypoint\app\bedrock\web\wp\wp-includes\template-loader.php(132): include()
+#1 C:\Users\shaik\Local Sites\waypoint\app\bedrock\web\wp\wp-blog-header.php(19): require_once('C:\\Users\\shaik\\...')
+#2 C:\Users\shaik\Local Sites\waypoint\app\bedrock\web\index.php(7): require('C:\\Users\\shaik\\...')
+#3 {main}
+  thrown in C:\Users\shaik\Local Sites\waypoint\app\bedrock\web\app\themes\waypoint-theme\waypoint-theme\index.php on line 12
+[12-Mar-2026 02:17:09 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function the_field() in C:\Users\shaik\Local Sites\waypoint\app\bedrock\web\app\themes\waypoint-theme\waypoint-theme\index.php:12
+Stack trace:
+#0 C:\Users\shaik\Local Sites\waypoint\app\bedrock\web\wp\wp-includes\template-loader.php(132): include()
+#1 C:\Users\shaik\Local Sites\waypoint\app\bedrock\web\wp\wp-blog-header.php(19): require_once('C:\\Users\\shaik\\...')
+#2 C:\Users\shaik\Local Sites\waypoint\app\bedrock\web\index.php(7): require('C:\\Users\\shaik\\...')
+#3 {main}
+  thrown in C:\Users\shaik\Local Sites\waypoint\app\bedrock\web\app\themes\waypoint-theme\waypoint-theme\index.php on line 12
+[12-Mar-2026 02:17:18 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function the_field() in C:\Users\shaik\Local Sites\waypoint\app\bedrock\web\app\themes\waypoint-theme\waypoint-theme\index.php:12
+Stack trace:
+#0 C:\Users\shaik\Local Sites\waypoint\app\bedrock\web\wp\wp-includes\template-loader.php(132): include()
+#1 C:\Users\shaik\Local Sites\waypoint\app\bedrock\web\wp\wp-blog-header.php(19): require_once('C:\\Users\\shaik\\...')
+#2 C:\Users\shaik\Local Sites\waypoint\app\bedrock\web\index.php(7): require('C:\\Users\\shaik\\...')
+#3 {main}
+  thrown in C:\Users\shaik\Local Sites\waypoint\app\bedrock\web\app\themes\waypoint-theme\waypoint-theme\index.php on line 12
+[12-Mar-2026 02:18:11 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function the_field() in C:\Users\shaik\Local Sites\waypoint\app\bedrock\web\app\themes\waypoint-theme\waypoint-theme\index.php:12
+Stack trace:
+#0 C:\Users\shaik\Local Sites\waypoint\app\bedrock\web\wp\wp-includes\template-loader.php(132): include()
+#1 C:\Users\shaik\Local Sites\waypoint\app\bedrock\web\wp\wp-blog-header.php(19): require_once('C:\\Users\\shaik\\...')
+#2 C:\Users\shaik\Local Sites\waypoint\app\bedrock\web\index.php(7): require('C:\\Users\\shaik\\...')
+#3 {main}
+  thrown in C:\Users\shaik\Local Sites\waypoint\app\bedrock\web\app\themes\waypoint-theme\waypoint-theme\index.php on line 12
+[12-Mar-2026 02:18:11 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function the_field() in C:\Users\shaik\Local Sites\waypoint\app\bedrock\web\app\themes\waypoint-theme\waypoint-theme\index.php:12
+Stack trace:
+#0 C:\Users\shaik\Local Sites\waypoint\app\bedrock\web\wp\wp-includes\template-loader.php(132): include()
+#1 C:\Users\shaik\Local Sites\waypoint\app\bedrock\web\wp\wp-blog-header.php(19): require_once('C:\\Users\\shaik\\...')
+#2 C:\Users\shaik\Local Sites\waypoint\app\bedrock\web\index.php(7): require('C:\\Users\\shaik\\...')
+#3 {main}
+  thrown in C:\Users\shaik\Local Sites\waypoint\app\bedrock\web\app\themes\waypoint-theme\waypoint-theme\index.php on line 12
+[12-Mar-2026 02:20:01 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function the_field() in C:\Users\shaik\Local Sites\waypoint\app\bedrock\web\app\themes\waypoint-theme\waypoint-theme\dogs.php:15
+Stack trace:
+#0 C:\Users\shaik\Local Sites\waypoint\app\bedrock\web\wp\wp-includes\template-loader.php(132): include()
+#1 C:\Users\shaik\Local Sites\waypoint\app\bedrock\web\wp\wp-blog-header.php(19): require_once('C:\\Users\\shaik\\...')
+#2 C:\Users\shaik\Local Sites\waypoint\app\bedrock\web\index.php(7): require('C:\\Users\\shaik\\...')
+#3 {main}
+  thrown in C:\Users\shaik\Local Sites\waypoint\app\bedrock\web\app\themes\waypoint-theme\waypoint-theme\dogs.php on line 15
+[12-Mar-2026 02:20:01 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function the_field() in C:\Users\shaik\Local Sites\waypoint\app\bedrock\web\app\themes\waypoint-theme\waypoint-theme\index.php:12
+Stack trace:
+#0 C:\Users\shaik\Local Sites\waypoint\app\bedrock\web\wp\wp-includes\template-loader.php(132): include()
+#1 C:\Users\shaik\Local Sites\waypoint\app\bedrock\web\wp\wp-blog-header.php(19): require_once('C:\\Users\\shaik\\...')
+#2 C:\Users\shaik\Local Sites\waypoint\app\bedrock\web\index.php(7): require('C:\\Users\\shaik\\...')
+#3 {main}
+  thrown in C:\Users\shaik\Local Sites\waypoint\app\bedrock\web\app\themes\waypoint-theme\waypoint-theme\index.php on line 12
+[12-Mar-2026 02:21:06 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function the_field() in C:\Users\shaik\Local Sites\waypoint\app\bedrock\web\app\themes\waypoint-theme\waypoint-theme\index.php:12
+Stack trace:
+#0 C:\Users\shaik\Local Sites\waypoint\app\bedrock\web\wp\wp-includes\template-loader.php(132): include()
+#1 C:\Users\shaik\Local Sites\waypoint\app\bedrock\web\wp\wp-blog-header.php(19): require_once('C:\\Users\\shaik\\...')
+#2 C:\Users\shaik\Local Sites\waypoint\app\bedrock\web\index.php(7): require('C:\\Users\\shaik\\...')
+#3 {main}
+  thrown in C:\Users\shaik\Local Sites\waypoint\app\bedrock\web\app\themes\waypoint-theme\waypoint-theme\index.php on line 12
+[12-Mar-2026 02:21:06 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function the_field() in C:\Users\shaik\Local Sites\waypoint\app\bedrock\web\app\themes\waypoint-theme\waypoint-theme\index.php:12
+Stack trace:
+#0 C:\Users\shaik\Local Sites\waypoint\app\bedrock\web\wp\wp-includes\template-loader.php(132): include()
+#1 C:\Users\shaik\Local Sites\waypoint\app\bedrock\web\wp\wp-blog-header.php(19): require_once('C:\\Users\\shaik\\...')
+#2 C:\Users\shaik\Local Sites\waypoint\app\bedrock\web\index.php(7): require('C:\\Users\\shaik\\...')
+#3 {main}
+  thrown in C:\Users\shaik\Local Sites\waypoint\app\bedrock\web\app\themes\waypoint-theme\waypoint-theme\index.php on line 12
+[12-Mar-2026 03:34:02 UTC] PHP Warning:  Undefined array key "favoritefood" in C:\Users\shaik\Local Sites\waypoint\app\bedrock\web\app\themes\waypoint-theme\dogs.php on line 167
+[12-Mar-2026 03:34:02 UTC] PHP Warning:  Undefined array key "favoritetoy" in C:\Users\shaik\Local Sites\waypoint\app\bedrock\web\app\themes\waypoint-theme\dogs.php on line 173
